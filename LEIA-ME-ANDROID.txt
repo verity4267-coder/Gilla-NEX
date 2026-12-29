@@ -1,0 +1,39 @@
+GILLA NEX — PACOTE PARA GERAR APK DE TESTE
+=========================================
+
+O QUE ESTE ZIP CONTÉM
+- O protótipo web original Gilla NEX (HTML/Three.js).
+- Os cinco modelos 3D de monstros (.glb).
+- O modelo e a textura do pacote de efeito de sangue recebido.
+- Configuração inicial do Capacitor para empacotar o protótipo como aplicativo Android.
+
+IMPORTANTE — ESTADO REAL DO PROJETO
+Este pacote NÃO é um jogo VR/multiplayer completo e NÃO contém um APK pronto.
+O protótipo atual é local e de um jogador. O menu e o protótipo existentes foram preservados.
+O asset de sangue foi incluído no projeto, mas ainda não está conectado a eventos de desmembramento.
+Não estão implementados/sincronizados: salas online, voz entre jogadores com filtros por equipe,
+Hand Tracking, controles VR completos, autoridade de monstro no servidor, desmembramento físico,
+respingo de sangue em outros jogadores, corpo removido após 30 segundos ou painel ADM online.
+Esses recursos exigem desenvolvimento de gameplay, backend multiplayer e testes em hardware VR;
+colocar arquivos em um ZIP não os implementa automaticamente.
+
+COMO GERAR O APK (Windows/macOS/Linux)
+1. Instale Node.js LTS e Android Studio.
+2. Instale no Android Studio o Android SDK e uma versão do SDK Platform.
+3. Extraia este ZIP para uma pasta.
+4. Abra um terminal nessa pasta e execute:
+
+   npm install
+   npx cap add android
+   npx cap sync android
+   npx cap open android
+
+5. No Android Studio, aguarde a sincronização do Gradle.
+6. Para testar no celular: conecte o Android com depuração USB e use Run.
+   Para criar APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
+
+OBSERVAÇÕES
+- O HTML usa Three.js por CDN; é necessária conexão com internet para carregar a biblioteca.
+- Este empacotamento Android é para testar a experiência web em Android, não transforma o jogo
+  em um aplicativo nativo de realidade virtual nem habilita automaticamente controles de Quest.
+- O pacote foi preparado como base de build; o APK deve ser compilado no Android Studio.
